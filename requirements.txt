@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+imbalanced-learn
+transformers
+torch
+gradio
+wordcloud
+groq
+tqdm

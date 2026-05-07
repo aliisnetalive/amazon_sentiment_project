@@ -1,0 +1,5 @@
+!python /content/drive/MyDrive/amazon_sentiment_project/app_gradio.py
+
+or 
+
+!python app_gradio.py
