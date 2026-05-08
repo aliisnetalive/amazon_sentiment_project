@@ -83,7 +83,7 @@ An end-to-end NLP and Machine Learning pipeline that classifies Amazon product r
 | **ML** | scikit-learn, imbalanced-learn (SMOTE) |
 | **Deep Learning** | PyTorch |
 | **Feature Engineering** | TF-IDF (scikit-learn), BERT Mean Pooling Embeddings |
-| **LLM** | Groq API (Llama 3.3 70B Versatile, Llama 3.1 8B Instant) |
+| **LLM** | Groq API (Llama 3.3 70B Versatile) |
 | **UI** | Gradio |
 | **Visualization** | Matplotlib, Seaborn, WordCloud |
 | **Environment** | Google Colab / Local |
